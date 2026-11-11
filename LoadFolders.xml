@@ -4,14 +4,14 @@
 	<v1.6>
 		<li>/</li>
 		<li>1.6</li>
-		<li IfModActive="redacted.segmentum.childrenoftheomnissiah">Mods/COTO</li>
-		<li IfModActive="phonicmas.rimdark.mankindsfinest">Mods/RD</li>
+		<li IfModActive="redacted.segmentum.childrenoftheomnissiah">1.6/Mods/COTO</li>
+		<li IfModActive="phonicmas.rimdark.mankindsfinest">1.6/Mods/RD</li>
 	</v1.6>
 
 	<v1.7>
 		<li>/</li>
 		<li>1.7</li>
-		<li IfModActive="redacted.segmentum.childrenoftheomnissiah">Mods/COTO</li>
-		<li IfModActive="phonicmas.rimdark.mankindsfinest">Mods/RD</li>
+		<li IfModActive="redacted.segmentum.childrenoftheomnissiah">1.7/Mods/COTO</li>
+		<li IfModActive="phonicmas.rimdark.mankindsfinest">1.7/Mods/RD</li>
 	</v1.7>
 </loadFolders>
